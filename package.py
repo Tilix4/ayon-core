@@ -1,6 +1,6 @@
 name = "core"
 title = "Core"
-version = "1.10.13+normaal.0.1"
+version = "1.10.13+normaal.0.2"
 
 client_dir = "ayon_core"
 
